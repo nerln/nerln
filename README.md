@@ -13,6 +13,16 @@ I'm a developer and PhD student at the Universitat de València, in the NIMLab g
 </a>
 </td>
 <td width="50%" valign="top">
+<a href="https://nerln.github.io/approdo/">
+<picture>
+<source media="(prefers-color-scheme: dark)" srcset="https://nerln.github.io/highlights/approdo-dark.png">
+<img src="https://nerln.github.io/highlights/approdo.png" alt="Approdo. Bookings for lab studies at fixed start times. Free on Cloudflare. Shows the booking page of a site for an invented lab, in Italian, with the session length, the place and the card for picking a day and a time." width="100%">
+</picture>
+</a>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
 <a href="https://zaffo-cirrus.nerln.workers.dev/">
 <picture>
 <source media="(prefers-color-scheme: dark)" srcset="https://nerln.github.io/highlights/zaffo-dark.png">
@@ -20,31 +30,21 @@ I'm a developer and PhD student at the Universitat de València, in the NIMLab g
 </picture>
 </a>
 </td>
-</tr>
-<tr>
 <td width="50%" valign="top">
-<a href="https://nerln.github.io/tamiz/">
+<a href="https://nerln.github.io/palestra-epso/">
 <picture>
-<source media="(prefers-color-scheme: dark)" srcset="https://nerln.github.io/highlights/tamiz-dark.png">
-<img src="https://nerln.github.io/highlights/tamiz.png" alt="tamiz. Valencian aid and grants. Your answers never leave the browser. Shows the start page, in Spanish, with the headline about aid and grants you may qualify for and a button to start." width="100%">
-</picture>
-</a>
-</td>
-<td width="50%" valign="top">
-<a href="https://nerln.github.io/falla/">
-<picture>
-<source media="(prefers-color-scheme: dark)" srcset="https://nerln.github.io/highlights/falla-dark.png">
-<img src="https://nerln.github.io/highlights/falla.png" alt="falla. Finds the frame where a 3D scene or a video breaks. In the browser. Shows its page, with the headline about finding the frame where a 3D scene breaks and a sample frame with the first problem outlined." width="100%">
+<source media="(prefers-color-scheme: dark)" srcset="https://nerln.github.io/highlights/palestra-epso-dark.png">
+<img src="https://nerln.github.io/highlights/palestra-epso.png" alt="Palestra EPSO. Timed practice for the EPSO AD5 competition, with sources. In Italian. Shows the start of its page, in Italian, with the heading about EU knowledge, digital skills and the written test, and the panel that estimates where you would stand in the ranking." width="100%">
 </picture>
 </a>
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
-<a href="https://woowoo-calendar.pages.dev/">
+<a href="https://nobodys-crown.nerln.workers.dev/">
 <picture>
-<source media="(prefers-color-scheme: dark)" srcset="https://nerln.github.io/highlights/woowoo-dark.png">
-<img src="https://nerln.github.io/highlights/woowoo.png" alt="WooWoo. A calendar with two views of the day: dates and thirteen moons. Shows the start of its site, with the headline about living by thirteen moons and a card that reads the day as a day of the fourth moon." width="100%">
+<source media="(prefers-color-scheme: dark)" srcset="https://nerln.github.io/highlights/nobodys-crown-dark.png">
+<img src="https://nerln.github.io/highlights/nobodys-crown.png" alt="Nobody's Crown. A survivor-like for the phone, with Gianmattia Barone. You steer, the hero shoots. Shows the title screen of the game, a hooded archer and an old woman with a lantern on a cliff above a misty swamp, with a giant and an army below and a button to start." width="100%">
 </picture>
 </a>
 </td>
@@ -65,7 +65,7 @@ I'm a developer and PhD student at the Universitat de València, in the NIMLab g
 
 I build tools, then I publish the thing that checks them.
 
-When a claim can be checked, the check ships with the code. plancia runs 4956 checks before every push, against a throwaway archive that never touches yours, and its release script refuses to build a release if any of them fails. claude-codex-bridge writes a session only for CLI versions it has been verified against, and ships the drift check to run after either CLI updates.
+When a claim can be checked, the check ships with the code. plancia runs 4994 checks before every push, against a throwaway archive that never touches yours, and its release script refuses to build a release if any of them fails. claude-codex-bridge writes a session only for CLI versions it has been verified against, and ships the drift check to run after either CLI updates.
 
 That is the whole idea. Anybody can claim a tool works. The interesting part is handing you the thing that would catch me if it did not.
 
