@@ -16,7 +16,7 @@ I'm a developer and PhD student at the Universitat de València, in the NIMLab g
 <a href="https://nerln.github.io/approdo/">
 <picture>
 <source media="(prefers-color-scheme: dark)" srcset="https://nerln.github.io/highlights/approdo-dark.png">
-<img src="https://nerln.github.io/highlights/approdo.png" alt="Approdo. Bookings for lab studies at fixed start times. Free on Cloudflare. Shows the booking page of a site for an invented lab, in Italian, with the session length, the place and the card for picking a day and a time." width="100%">
+<img src="https://nerln.github.io/highlights/approdo.png" alt="Approdo. Bookings for lab studies at fixed start times. Free on Cloudflare. Shows the start of its site, with the headline about bookings for lab studies and an example booking page for an invented lab." width="100%">
 </picture>
 </a>
 </td>
@@ -31,16 +31,6 @@ I'm a developer and PhD student at the Universitat de València, in the NIMLab g
 </a>
 </td>
 <td width="50%" valign="top">
-<a href="https://nerln.github.io/palestra-epso/">
-<picture>
-<source media="(prefers-color-scheme: dark)" srcset="https://nerln.github.io/highlights/palestra-epso-dark.png">
-<img src="https://nerln.github.io/highlights/palestra-epso.png" alt="Palestra EPSO. Timed practice for the EPSO AD5 competition, with sources. In Italian. Shows the start of its page, in Italian, with the heading about EU knowledge, digital skills and the written test, and the panel that estimates where you would stand in the ranking." width="100%">
-</picture>
-</a>
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
 <a href="https://nobodys-crown.nerln.workers.dev/">
 <picture>
 <source media="(prefers-color-scheme: dark)" srcset="https://nerln.github.io/highlights/nobodys-crown-dark.png">
@@ -48,11 +38,21 @@ I'm a developer and PhD student at the Universitat de València, in the NIMLab g
 </picture>
 </a>
 </td>
+</tr>
+<tr>
 <td width="50%" valign="top">
-<a href="https://aprendecontigo.pages.dev/">
+<a href="https://nerln.github.io/tamiz/">
 <picture>
-<source media="(prefers-color-scheme: dark)" srcset="https://nerln.github.io/highlights/contigo-dark.png">
-<img src="https://nerln.github.io/highlights/contigo.png" alt="contigo. Learn a language, with you. Alone first, then with someone you love. Shows the start of its site, with the headline about studying alone first and then with someone, beside a phone showing the app." width="100%">
+<source media="(prefers-color-scheme: dark)" srcset="https://nerln.github.io/highlights/tamiz-dark.png">
+<img src="https://nerln.github.io/highlights/tamiz.png" alt="tamiz. Valencian aid and grants. Your answers never leave the browser. Shows the start page, in Spanish, with the headline about aid and grants you may qualify for and a button to start." width="100%">
+</picture>
+</a>
+</td>
+<td width="50%" valign="top">
+<a href="https://nerln.github.io/palestra-epso/">
+<picture>
+<source media="(prefers-color-scheme: dark)" srcset="https://nerln.github.io/highlights/palestra-epso-dark.png">
+<img src="https://nerln.github.io/highlights/palestra-epso.png" alt="Palestra EPSO. Timed practice for the EPSO AD5 competition, with sources. In Italian. Shows the start of its page, in Italian, with the heading about EU knowledge, digital skills and the written test, and the panel that estimates where you would stand in the ranking." width="100%">
 </picture>
 </a>
 </td>
