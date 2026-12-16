@@ -31,14 +31,6 @@ I'm a developer and PhD student at the Universitat de València, in the NIMLab g
 </tr>
 <tr>
 <td width="50%" valign="top">
-<a href="https://github.com/nerln/tamiz">
-<picture>
-<source media="(prefers-color-scheme: dark)" srcset="https://nerln.github.io/highlights/tamiz-dark.png">
-<img src="https://nerln.github.io/highlights/tamiz.png" alt="tamiz. Valencian aid and grants. Your answers never leave the browser. Shows the start page, in Spanish, with the headline about aid and grants you may qualify for and a button to start." width="100%">
-</picture>
-</a>
-</td>
-<td width="50%" valign="top">
 <a href="https://github.com/nerln/plancia">
 <picture>
 <source media="(prefers-color-scheme: dark)" srcset="https://nerln.github.io/highlights/plancia-dark.png">
@@ -46,8 +38,6 @@ I'm a developer and PhD student at the Universitat de València, in the NIMLab g
 </picture>
 </a>
 </td>
-</tr>
-<tr>
 <td width="50%" valign="top">
 <a href="https://github.com/nerln/reflip">
 <picture>
@@ -56,11 +46,21 @@ I'm a developer and PhD student at the Universitat de València, in the NIMLab g
 </picture>
 </a>
 </td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 <a href="https://github.com/nerln/argano">
 <picture>
 <source media="(prefers-color-scheme: dark)" srcset="https://nerln.github.io/highlights/argano-dark.png">
 <img src="https://nerln.github.io/highlights/argano.png" alt="argano. Repairs a video that will not play, in the browser. Nothing is uploaded. Shows its page in the browser, with a drop area for a video that will not play and a note that the video is not uploaded." width="100%">
+</picture>
+</a>
+</td>
+<td width="50%" valign="top">
+<a href="https://github.com/nerln/vesta">
+<picture>
+<source media="(prefers-color-scheme: dark)" srcset="https://nerln.github.io/highlights/vesta-dark.png">
+<img src="https://nerln.github.io/highlights/vesta.png" alt="vesta. Try your clothes on a photo of yourself. Made with Gianmattia Barone. Shows the wardrobe in the browser, with generic garments such as a cardigan and a tank top." width="100%">
 </picture>
 </a>
 </td>
