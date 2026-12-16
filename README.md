@@ -8,7 +8,7 @@ I'm a developer and PhD student at the Universitat de València, in the NIMLab g
 
 </div>
 
-<h3 align="center">Open source</h3>
+<h3 align="center">Projects</h3>
 
 <table>
 <tr>
