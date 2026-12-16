@@ -39,16 +39,6 @@ I'm a developer and PhD student at the Universitat de València, in the NIMLab g
 </a>
 </td>
 <td width="50%" valign="top">
-<a href="https://github.com/nerln/palestra-epso">
-<picture>
-<source media="(prefers-color-scheme: dark)" srcset="https://nerln.github.io/highlights/palestra-epso-dark.png">
-<img src="https://nerln.github.io/highlights/palestra-epso.png" alt="Palestra EPSO. Timed practice for the EPSO AD5 competition, with sources. In Italian. Shows the start of its page, in Italian, with the heading about EU knowledge, digital skills and the written test, and the panel that estimates where you would stand in the ranking." width="100%">
-</picture>
-</a>
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
 <a href="https://github.com/nerln/plancia">
 <picture>
 <source media="(prefers-color-scheme: dark)" srcset="https://nerln.github.io/highlights/plancia-dark.png">
@@ -56,11 +46,21 @@ I'm a developer and PhD student at the Universitat de València, in the NIMLab g
 </picture>
 </a>
 </td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 <a href="https://github.com/nerln/reflip">
 <picture>
 <source media="(prefers-color-scheme: dark)" srcset="https://nerln.github.io/highlights/reflip-dark.png">
 <img src="https://nerln.github.io/highlights/reflip.png" alt="reflip. Removes text watermarks with a local model, then checks they are gone. Shows the Mac window with a text to rewrite, the rewritten result and the figures measured afterwards." width="100%">
+</picture>
+</a>
+</td>
+<td width="50%" valign="top">
+<a href="https://github.com/nerln/argano">
+<picture>
+<source media="(prefers-color-scheme: dark)" srcset="https://nerln.github.io/highlights/argano-dark.png">
+<img src="https://nerln.github.io/highlights/argano.png" alt="argano. Repairs a video that will not play, in the browser. Nothing is uploaded. Shows its page in the browser, with a drop area for a video that will not play and a note that the video is not uploaded." width="100%">
 </picture>
 </a>
 </td>
