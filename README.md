@@ -8,7 +8,7 @@ I'm a developer and PhD student at the Universitat de València, in the NIMLab g
 
 </div>
 
-### Open source
+<h3 align="center">Open source</h3>
 
 <table>
 <tr>
@@ -67,7 +67,7 @@ I'm a developer and PhD student at the Universitat de València, in the NIMLab g
 </tr>
 </table>
 
-### Contributions to other projects
+<h3 align="center">Contributions to other projects</h3>
 
 **[CTranslate2](https://github.com/OpenNMT/CTranslate2)** is the engine under faster-whisper. Since 4.9.0 it has a Metal backend, written by [TBO22](https://github.com/TBO22), that runs Whisper on the GPU of a Mac. My changes went into it before the release: the top-k kernel at k = 16, a race between threads in matrix multiplication, GPU errors that could reach the wrong thread ([#1](https://github.com/TBO22/CTranslate2/pull/1)), and integer loops that read memory before the GPU had finished writing it ([#3](https://github.com/TBO22/CTranslate2/pull/3)). I also wrote a faster attention kernel for the Whisper encoder ([#4](https://github.com/TBO22/CTranslate2/pull/4)), merged into the branch of [#2163](https://github.com/OpenNMT/CTranslate2/pull/2163), which is still open.
 
@@ -77,7 +77,7 @@ I'm a developer and PhD student at the Universitat de València, in the NIMLab g
 
 **[SmartTubeIOS](https://github.com/milika/SmartTubeIOS/pull/171)**: channel pages load every video, not only the first page.
 
-### How these are written
+<h3 align="center">How these are written</h3>
 
 I build tools, then I publish the thing that checks them.
 
