@@ -8,6 +8,16 @@ I'm a developer and PhD student at the Universitat de València, in the NIMLab g
 
 </div>
 
+<h3 align="center">Contributions to other projects</h3>
+
+**[CTranslate2](https://github.com/OpenNMT/CTranslate2)** is the engine under faster-whisper. Since 4.9.0 it has a Metal backend, written by [TBO22](https://github.com/TBO22), that runs Whisper on the GPU of a Mac. My changes went into it before the release: the top-k kernel at k = 16, a race between threads in matrix multiplication, GPU errors that could reach the wrong thread ([#1](https://github.com/TBO22/CTranslate2/pull/1)), and integer loops that read memory before the GPU had finished writing it ([#3](https://github.com/TBO22/CTranslate2/pull/3)). I also wrote a faster attention kernel for the Whisper encoder ([#4](https://github.com/TBO22/CTranslate2/pull/4)), merged into the branch of [#2163](https://github.com/OpenNMT/CTranslate2/pull/2163), which is still open.
+
+**[scriba](https://github.com/nerln/scriba)** is where that work is already in use. It turns a recording into a document that says who said what, on your own machine, and it asks for the new attention by itself. With a build of that branch, transcribing four real recordings went [from 623 to 406 seconds](https://github.com/nerln/scriba#flashattention-on-metal) in all.
+
+**[Vesuvius Challenge](https://github.com/ScrollPrize/villa/pulls?q=is%3Apr+is%3Amerged+author%3Anerln)** reads the papyrus scrolls that the eruption carbonised at Herculaneum. My merged fixes make ink detection run on Apple Silicon, repair a render mode that came out black, and keep the tools building on new versions of macOS. I also carried forward a multi-GPU training fix by axiosdevs, adding its test ([#2429](https://github.com/ScrollPrize/villa/pull/2429)). The work won [two progress prizes](https://scrollprize.org/winners), for September and October 2026.
+
+**[SmartTubeIOS](https://github.com/milika/SmartTubeIOS/pull/171)**: channel pages load every video, not only the first page.
+
 <h3 align="center">Projects</h3>
 
 <table>
@@ -66,16 +76,6 @@ I'm a developer and PhD student at the Universitat de València, in the NIMLab g
 </td>
 </tr>
 </table>
-
-<h3 align="center">Contributions to other projects</h3>
-
-**[CTranslate2](https://github.com/OpenNMT/CTranslate2)** is the engine under faster-whisper. Since 4.9.0 it has a Metal backend, written by [TBO22](https://github.com/TBO22), that runs Whisper on the GPU of a Mac. My changes went into it before the release: the top-k kernel at k = 16, a race between threads in matrix multiplication, GPU errors that could reach the wrong thread ([#1](https://github.com/TBO22/CTranslate2/pull/1)), and integer loops that read memory before the GPU had finished writing it ([#3](https://github.com/TBO22/CTranslate2/pull/3)). I also wrote a faster attention kernel for the Whisper encoder ([#4](https://github.com/TBO22/CTranslate2/pull/4)), merged into the branch of [#2163](https://github.com/OpenNMT/CTranslate2/pull/2163), which is still open.
-
-**[scriba](https://github.com/nerln/scriba)** is where that work is already in use. It turns a recording into a document that says who said what, on your own machine, and it asks for the new attention by itself. With a build of that branch, transcribing four real recordings went [from 623 to 406 seconds](https://github.com/nerln/scriba#flashattention-on-metal) in all.
-
-**[Vesuvius Challenge](https://github.com/ScrollPrize/villa/pulls?q=is%3Apr+is%3Amerged+author%3Anerln)** reads the papyrus scrolls that the eruption carbonised at Herculaneum. My merged fixes make ink detection run on Apple Silicon, correct a training loss that collapsed its classes across several GPUs, and keep the tools building on new versions of macOS. They won [two progress prizes](https://scrollprize.org/winners), for September and October 2026.
-
-**[SmartTubeIOS](https://github.com/milika/SmartTubeIOS/pull/171)**: channel pages load every video, not only the first page.
 
 <h3 align="center">How these are written</h3>
 
