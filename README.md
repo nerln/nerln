@@ -82,5 +82,3 @@ I'm a developer and PhD student at the Universitat de València, in the NIMLab g
 I build tools, then I publish the thing that checks them.
 
 When a claim can be checked, the check ships with the code. plancia runs 4994 checks before every push, against a throwaway archive that never touches yours, and its release script refuses to build a release if any of them fails. claude-codex-bridge writes a session only for CLI versions it has been verified against, and ships the drift check to run after either CLI updates.
-
-That is the whole idea. Anybody can claim a tool works.
